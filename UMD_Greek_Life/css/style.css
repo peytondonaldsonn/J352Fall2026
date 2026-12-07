@@ -1,0 +1,427 @@
+/* General Styles */
+body {
+    background-color: #faf7f3;
+    color: #292525;
+    font-family: 'Source Serif 4', Georgia, serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Source Serif 4', Georgia, serif;
+    color: #651b30;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: 49px;
+    margin: 16px 0;
+}
+
+h2 {
+    font-size: 36px;
+    margin: 8px 0 22px;
+}
+
+h3 {
+    font-size: 30px;
+}
+
+a {
+    color: #85263d;
+    text-decoration: underline;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 12px;
+    padding: 9px 4px;
+    color: #514745;
+}
+
+/* Header */
+
+header {
+    background-color: #651b30;
+    color: white;
+    padding: 22px 0;
+    font-family: 'Libre Franklin', sans-serif;
+    border-bottom: 5px solid #c9a36b;
+}
+
+.masthead {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.masthead-sub {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* Headline and Main Image */
+
+.story-header {
+    padding: 38px 0;
+    border-bottom: 1px solid #d9c9c1;
+}
+
+.kicker {
+    font-family: 'Libre Franklin', sans-serif;
+    color: #85263d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.deck {
+    font-size: 21px;
+    color: #514745;
+}
+
+.byline {
+    font-family: 'Libre Franklin', sans-serif;
+    color: #85263d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.hero {
+    background-color: #eee3d5;
+    padding: 10px;
+    border-bottom: 5px solid #c9a36b;
+}
+
+/* Story Navigation */
+
+.story-nav {
+    font-family: 'Libre Franklin', sans-serif;
+    background-color: #651b30;
+    color: white;
+    padding: 18px 22px;
+    margin-bottom: 32px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.story-nav p {
+    font-size: 11px;
+    color: #f1d6ac;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.story-nav a {
+    color: white;
+    display: inline-block;
+    padding: 3px 7px;
+}
+
+/* Article */
+
+article {
+    padding-top: 30px;
+    padding-bottom: 55px;
+}
+
+article p {
+    font-size: 19px;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+.lede {
+    font-size: 27px;
+    color: #651b30;
+    font-weight: bold;
+    border-left: 4px solid #c9a36b;
+    padding-left: 18px;
+}
+
+.section-number {
+    font-family: 'Libre Franklin', sans-serif;
+    color: #52634d;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 45px;
+    padding-top: 18px;
+    border-top: 2px solid #c9a36b;
+}
+
+/* Pull Quote */
+
+.pull-quote {
+    background-color: #f0e0e2;
+    color: #651b30;
+    border-left: 6px solid #85263d;
+    font-size: 34px;
+    line-height: 1.35;
+    padding: 34px;
+    margin: 38px 0;
+}
+
+cite {
+    font-family: 'Libre Franklin', sans-serif;
+}
+
+.pull-quote cite {
+    color: #651b30;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Interactive Safety Graphic */
+
+.safety-graphic {
+    background-color: #e7ece2;
+    padding: 28px;
+    margin: 38px 0;
+    border-top: 5px solid #52634d;
+}
+
+.safety-graphic h3 {
+    color: #35452f;
+}
+
+.graphic-label {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #52634d;
+}
+
+details {
+    background-color: #faf7f3;
+    padding: 14px;
+    margin: 10px 0;
+    border-left: 4px solid #52634d;
+}
+
+summary {
+    font-family: 'Libre Franklin', sans-serif;
+    color: #35452f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #651b30;
+    color: white;
+    padding: 22px 0;
+    font-family: 'Libre Franklin', sans-serif;
+    border-top: 5px solid #c9a36b;
+}
+
+footer a {
+    color: white;
+    margin-left: 20px;
+}
+
+/* Interactive Timeline */
+.timeline {
+    background-color: #faf7f3;
+    border-top: 4px solid #651b30;
+    padding: 15px;
+    margin: 25px 0;
+}
+
+.timeline h3 {
+    color: #651b30;
+    font-size: 24px;
+}
+
+.timeline iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+.timeline .caption {
+    font-size: 12px;
+    color: #666;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+/* Right Sidebar */
+.sidebar {
+    padding-top: 30px;
+}
+
+.sidebar .safety-graphic {
+    margin: 0 0 25px;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    font-size: 25px;
+}
+
+.sidebar p {
+    font-size: 15px;
+}
+
+.sidebar summary {
+    font-size: 14px;
+}
+
+.sidebar figcaption {
+    font-size: 11px;
+}
+
+/* Campus Resources */
+.resources {
+    background-color: #f0e0e2;
+    border-top: 5px solid #651b30;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.resource-label {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #85263d;
+}
+
+.resources h3 {
+    font-size: 25px;
+    margin: 10px 0 15px;
+}
+
+.resources h4 {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.resources p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.resources hr {
+    border-bottom: 1px solid #c9a36b;
+    margin: 18px 0;
+}
+
+/* Greek Life Recruitment Image */
+.recruitment {
+    background-color: #eee3d5;
+    border-top: 5px solid #c9a36b;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.recruitment-label {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #651b30;
+    margin-bottom: 12px;
+}
+
+.recruitment img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+}
+
+.recruitment figcaption {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Further Reading */
+.further-reading {
+    background-color: #faf7f3;
+    border-top: 5px solid #c9a36b;
+    border-bottom: 1px solid #c9a36b;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.reading-label {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    color: #651b30;
+}
+
+.further-reading h3 {
+    font-size: 25px;
+    margin: 10px 0 20px;
+}
+
+.further-reading h4 {
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.further-reading p {
+    font-size: 12px;
+    color: #666;
+}
+
+.further-reading hr {
+    border-bottom: 1px solid #c9a36b;
+    margin: 15px 0;
+}
+
+/* Sidebar Pull Quote */
+.sidebar-quote {
+    background-color: #651b30;
+    border-left: 5px solid #c9a36b;
+    padding: 25px;
+    margin: 0 0 25px;
+}
+
+.sidebar-quote p {
+    color: white;
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 26px;
+    line-height: 1.4;
+}
+
+.sidebar-quote cite {
+    color: #f1d6ac;
+    font-family: 'Libre Franklin', sans-serif;
+    font-size: 12px;
+}
+
+/* Sidebar Spacing */
+.sidebar .safety-graphic {
+    margin-bottom: 60px;
+}
+
+.sidebar .resources {
+    margin-bottom: 100px;
+}
+
+.sidebar .recruitment {
+    margin-bottom: 80px;
+}
+
+.sidebar .further-reading {
+    margin-bottom: 120px;
+}
+
+.sidebar .sidebar-quote {
+    margin-bottom: 30px;
+}
